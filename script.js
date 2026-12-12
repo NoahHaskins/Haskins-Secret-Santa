@@ -18,47 +18,51 @@ function displayNames() {
 const gifteeLinks = {
     "Janell" : "https://www.amazon.com/hz/wishlist/ls/EQDZ8HBJKA3Y?ref=cm_sw_sm_r_un_un_Coqf9zkFtbkZM",
     //Grandparents
-    "Grandpa" : "https://www.amazon.com/hz/wishlist/ls/3S2LUJYN35W6Y?ref_=wl_fv_le",
+    "Grandpa" : "https://www.amazon.com/hz/wishlist/ls/3S2LUJYN35W6Y?ref=cm_sw_sm_r_un_un_6WFNOoCuBlE68",
     "Grandma": "https://docs.google.com/document/d/12y8Z5Q3L_J5vJmuY82WhAycDZKCcLi5VLAwCklYNjVQ/edit?usp=sharing",
     //Ashworth
     "Kirk": "https://www.amazon.com/hz/wishlist/ls/5VSEWEWQUIS8?ref_=wl_share",
     "Andrea": "https://www.amazon.com/hz/wishlist/ls/2BAMBFK9FQ0TX?ref_=wl_share",
     "Elizabeth": "https://www.amazon.com/hz/wishlist/ls/2CKPEKWSTY4W8?ref_=wl_share",
-    "Noah": "https://www.amazon.com/hz/wishlist/ls/EKMT0LZNA4NB?ref_=wl_share",
+    "Noah": "https://www.amazon.com/hz/wishlist/ls/BSPKNIV53QMR?ref_=wl_share",
     "Raya": "https://www.amazon.com/hz/wishlist/ls/3M4CUCEBEXKI1?ref_=wl_share",
     "Nathan": "https://www.amazon.com/hz/wishlist/ls/2US6G3ZDP07CM?ref_=wl_share",
+    "Izzy": "",
     "Gwen": "https://www.amazon.com/hz/wishlist/ls/I1ETWW5Y8Z9K?ref_=wl_share",
     //Garcia
     "LaDona": "https://www.amazon.com/hz/wishlist/ls/33SH492P9N4XT?ref_=wl_share",
     "Nick": "https://www.amazon.com/hz/wishlist/ls/2QSW0VVWH0E1I?ref_=wl_share",
     "Ezra": "https://www.amazon.com/hz/wishlist/ls/3VNDUZSZNVSOI?ref_=wl_share",
-    "Shayla": "https://www.amazon.com/hz/wishlist/ls/3D39LTOGW0K6K?type=wishlist",
+    "Shayla": "https://www.amazon.com/hz/wishlist/ls/3D39LTOGW0K6K?ref_=wl_share",
+    "Harrison": "https://www.amazon.com/hz/wishlist/ls/2VP6LGTWTQUDE?ref_=wl_share",
     "Trinidad": "https://www.amazon.com/hz/wishlist/ls/17GFSTA1KUFAL?ref=cm_sw_sm_r_un_un_KDt8FgbNGmjI2",
     "Mackenzie": "https://www.amazon.com/hz/wishlist/ls/2LFIQEZK8WIZM?ref=cm_sw_sm_r_un_un_RvkiPFLO0kLac",
-    "Krya": "https://www.amazon.com/hz/wishlist/ls/TSALHVZTKSKX?ref_=wl_share",
-    "Landon": "https://www.amazon.com/hz/wishlist/ls/WKQZNZEU5QJG?ref_=wl_share"
+    "Kyra": "https://www.amazon.com/hz/wishlist/ls/TSALHVZTKSKX?ref_=wl_share",
+    "Tyler": ""
 };
 
 // Map code strings directly to their participant number (1-based)
 const codes = {
-    "0409": 1, // grandma
-    "1904": 2, // grandpa
-    "0401": 3, // janell
-    "2003": 4, // ladona
-    "0512": 5, // nick
-    "1801": 6, // ezra
-    "2005": 7, // shayla
-    "1901": 8, // trinidad
-    "1905": 9, // mackenzie
-    "0318": 10, // krya
-    "0520": 11, // landon
-    "1901": 12, // kirk
-    "1420": 13, // andrea
-    "0103": 14, // noah
-    "0818": 15, // raya
-    "0919": 16, // nathan
-    "2013": 17, // elizabeth
-    "0119": 18, // gwen
+    "1": 1, // grandma
+    "2": 2, // grandpa
+    "3": 3, // janell
+    "4": 4, // ladona
+    "5": 5, // nick
+    "6": 6, // ezra
+    "7": 7, // shayla
+    "8": 8, // harrison
+    "9": 9, // trinidad
+    "10": 10, // mackenzie
+    "11": 11, // kyra
+    "12": 12, // Tyler
+    "13": 13, // kirk
+    "14": 14, // andrea
+    "15": 15, // noah
+    "16": 16, // raya
+    "17": 17, // nathan
+    "18": 18, // izzy
+    "19": 19, // elizabeth
+    "20": 20, // gwen
     
 };
 
@@ -85,7 +89,7 @@ function findGiftee() {
     const gifteeListUrl = gifteeLinks[gifteeName];
 
     document.getElementById("gifteeResult").textContent =
-        `Your giftee is: ${gifteeName}`;
+        `${currentName}'s giftee is: ${gifteeName}`;
 
     // Only show a link if we have a URL for this giftee
     if (gifteeListUrl) {
@@ -133,8 +137,3 @@ function parseAssignments(content) {
 
     displayNames();
 }
-
-
-
-
-
